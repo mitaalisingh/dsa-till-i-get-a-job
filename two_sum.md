@@ -2,6 +2,7 @@
 
 ### Links:
 - **Problem:** [LeetCode #1 — Two Sum](https://leetcode.com/problems/two-sum/)
+- **Youtube:** [This video is proof of me live coding it](https://www.youtube.com/@mitaalisingh_tech)
 ______________________________________________________________________________________________________________________________________________________________________________________
 ### Thought Process:
 - Return the indices of the two numbers in nums that add up to target
