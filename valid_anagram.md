@@ -2,6 +2,7 @@
 
 ### Links: 
 - **Problem:** [LeetCode #242 — Valid Anagram](https://leetcode.com/problems/valid-anagram/description/)
+- **Youtube:** [This video is proof of me live coding it](https://www.youtube.com/@mitaalisingh_tech)
 _______________________________________________________________________________________________________________________________________________________________
 ### Thought Process:
 - The collections module lets u simply count the number of the alphabets, so thats one way to do it
