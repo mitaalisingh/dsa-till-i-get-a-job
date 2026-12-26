@@ -2,6 +2,7 @@
 
 ### Links:
 - *Problem:* [LeetCode #238 — Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/description/)
+- **Youtube:** [This video is proof of me live coding it](https://www.youtube.com/@mitaalisingh_tech)
 
 ### Thought Process:
 - Multiplying all the other numbers for every position works, but it's slow
